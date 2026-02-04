@@ -35,7 +35,7 @@ function Card() {
             <p>{post.excerpt ?? "No excerpt available"}</p>
             <div className="card-actions justify-end">
               <Link to={`/blog/${post.id}`} className="btn btn-primary">
-                View more
+                Read more
               </Link>
             </div>
           </div>
