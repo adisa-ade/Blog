@@ -4,6 +4,8 @@ import { useLocation } from '@tanstack/react-router'
 
 
 function Header() {
+  
+  // current url location
   const location = useLocation()  
   return (
     <div className="navbar bg-base-100 flex justify-between shadow-sm">

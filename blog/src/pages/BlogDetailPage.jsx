@@ -5,6 +5,8 @@ import { getPostsId } from "../api/posts";
 import formatDate from "../helper.js";
 
 function BlogDetailPage() {
+  
+  // Extract ID of the clicked post
   const { blogId } = useParams({ strict: false });
 
   const {

@@ -3,6 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { getPosts } from "../api/posts";
 
+// Blog Card
 function Card() {
   const {
     data = [],
