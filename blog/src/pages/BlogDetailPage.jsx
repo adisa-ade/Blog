@@ -20,7 +20,7 @@ function BlogDetailPage() {
     return (
       <div className="flex gap-6 flex-wrap justify-center my-10">
         <span className="loading loading-bars loading-xs"></span>
-        <span className="loading loading-bars loading-md"></span>
+        <span className="loading loading-bars loadin  g-md"></span>
         <span className="loading loading-bars loading-xl"></span>
       </div>
     );

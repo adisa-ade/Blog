@@ -22,7 +22,7 @@ const rootRoute = createRootRoute({
       <Footer />
     </div>
   ),
-  notFoundComponent: () => <NotFoundPage />,
+  notFoundComponent: NotFoundPage
 });
 
 const indexRoute = createRoute({
